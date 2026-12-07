@@ -1,0 +1,21 @@
+{
+  "owner": {"name": "Sam", "id": "owner", "partners": []},
+  "about": "One or two lines on what the work is. Given to the teacher and the Claude seat as background.",
+
+  "hermes_home": "~/.hermes",
+  "workspace": "",
+  "sandbox_mount": "/workspace",
+  "port": 4791,
+  "offline": false,
+
+  "agents": {
+    "default": {"name": "Hermes", "role": "General helper"},
+    "research": {"name": "Research", "role": "Research & drafts", "color": "#a6c9a0"}
+  },
+  "folders": {},
+  "default_plan": "",
+  "plan_aliases": {},
+
+  "teacher": {"enabled": true, "model": "haiku"},
+  "claude": {"enabled": false, "model": "", "dirs": [], "allow": [], "deny": [], "may_edit_desk": false}
+}

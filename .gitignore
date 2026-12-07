@@ -1,0 +1,12 @@
+# the Desk's own notes (marks, chats, caches) and anything built or generated
+state/
+demo/
+Consilium.app/
+app/.clt-fix/
+tools/shots/
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+# never commit a real config
+config.json
